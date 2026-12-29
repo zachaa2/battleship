@@ -28,7 +28,11 @@ pnpm run format
 
 # Assets
 
-Found in `public/assets`.
+Found in `public/`.
+
+Sounds - `public/sounds`
+
+Fonts - `public/fonts`
 
 ## Sounds
 

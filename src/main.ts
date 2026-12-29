@@ -8,13 +8,13 @@ if (isDev) {
 }
 
 // load fonts
-k.loadFont('VT323', 'assets/fonts/VT323/VT323-Regular.ttf')
+k.loadFont('VT323', 'fonts/VT323/VT323-Regular.ttf')
 
 // load shader
 loadWaterShader()
 
 // load sounds
-k.loadSound('stormy-sea', 'assets/sounds/stormy-sea.wav')
+k.loadSound('stormy-sea', 'sounds/stormy-sea.wav')
 
 // load scenes
 k.scene('main-menu', mainMenu)
