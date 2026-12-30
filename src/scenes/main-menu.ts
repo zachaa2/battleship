@@ -2,6 +2,8 @@ import k from '../kaplayCtx'
 import { DEFAULT_FONT } from '../utils/fonts'
 import { fadeAudioIn } from '../utils/audio'
 import makeWaterBg from '../entities/makeWaterBg'
+import makeGrid from '../entities/makeGrid'
+import { GRID_CELL_COUNT, GRID_CELL_SIZE, GRID_SIZE } from '../config/game'
 
 export default function mainMenu() {
     // sfx
@@ -23,9 +25,17 @@ export default function mainMenu() {
                 angle: Math.cos(k.time() * 4 + idx * 0.5),
             }),
         }),
-        k.pos(k.center().x, 150),
+        k.pos(k.center().x, 100),
         k.anchor('center'),
     ])
 
     makeWaterBg()
+    makeGrid(
+        GRID_CELL_COUNT,
+        k.vec2(
+            (k.width() - GRID_SIZE) / 2,
+            k.height() - (GRID_SIZE + k.height() * 0.05)
+        ),
+        GRID_CELL_SIZE
+    )
 }
